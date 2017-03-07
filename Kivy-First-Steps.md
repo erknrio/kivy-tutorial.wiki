@@ -1,3 +1,7 @@
+# ¿Qué es kivy?
+
+Kivy es un framework python multiplataforma orientado a crear NUI (Natural User Interface).
+
 # Instalación
 
 Tenemos varios métodos de instalación. Nos centramos en Linux que viene con dos:
