@@ -8,7 +8,7 @@ En estos dos ejemplos vamos a mostrar las diferencias entre python y kivy. Usare
 
 En la versión de python tenemos unidas la interfaz gráfica y la funcionad de los botones. Al crecer nuestra aplicación puede hacer que el código sea más complicado de mantener. Usa la rama **buttons-grid-python** para ver el ejemplo: `git checkout buttons-grid-python`.
 
-Y ejecuta el fichero main.py: `python3 main.py`
+Y ejecuta el fichero `main.py`: `python3 main.py`.
 
 ## Comentamos el código
 
@@ -25,6 +25,10 @@ Terminamos agregando el resto de botones.
 En kivy separamos la interfaz gráfica en un nuevo fichero que llamamo **buttonsgrid.kv** Si conoces yaml el formato del fichero te resultará muy familiar.
 
 No es necesario que importemos cada librería para botones, etc. en nuestro main.py ya que kivy lo hace por defecto.
+
+Para poder ver este ejemplo debemos cargar la rama donde se encuentra con: `git checkout buttons-grid-python`.
+
+Y ejecuta el fichero `main.py`: `python3 main.py`.
 
 ## Comentamos el código
 
