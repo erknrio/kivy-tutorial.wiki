@@ -26,7 +26,7 @@ En kivy separamos la interfaz gráfica en un nuevo fichero que llamamo **buttons
 
 No es necesario que importemos cada librería para botones, etc. en nuestro main.py ya que kivy lo hace por defecto.
 
-Para poder ver este ejemplo debemos cargar la rama donde se encuentra con: `git checkout buttons-grid-python`.
+Para poder ver este ejemplo debemos cargar la rama donde se encuentra con: `git checkout buttons-grid-kivy`.
 
 Y ejecuta el fichero `main.py`: `python3 main.py`.
 
