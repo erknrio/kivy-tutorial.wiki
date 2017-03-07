@@ -1,6 +1,6 @@
 # Introducción
 
-Si has llegado hasta aquí directamente y no conoces kivy te recomiendo empezar por la página de [primeros pasos](Kivy-First-Steps)
+Si has llegado hasta aquí directamente y no conoces kivy te recomiendo empezar por la página de [[primeros pasos|Kivy-First-Steps]].
 
 En estos dos ejemplos vamos a mostrar las diferencias entre python y kivy. Usaremos kivy para separar la interfaz gráfica de la funcionalidad.
 
