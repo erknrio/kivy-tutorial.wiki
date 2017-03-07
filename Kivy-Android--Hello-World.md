@@ -34,7 +34,13 @@ Habilita en tu dispositivo Android la depuración USB. Puedes seguir [esta guía
 
 Si todo fue correcto, conecta tu dispositivo y usa `buildozer android debug deploy run`, te pedirá que des acceso a la app, pulsa en "Aceptar" en tu dispositivo y continúa. Si por algún motivo se detuvo el proceso ejecuta el comando nuevamente en la consola de tu ordenador.
 
-**Posible error:** `TypeError: write() argument 1 must be unicode, not str`.
+### Errores conocidos
+
+- Este pasa la primera vez que construimos la app:
+`TypeError: write() argument 1 must be unicode, not str`.
+
+- A veces la app se puede abrir y cerrar directamente o tener un comportamiento indeseado, ¿cómo **debugeamos**?:
+Usa `buildozer android deploy run logcat`.
 
 # Jugando con el texto
 
