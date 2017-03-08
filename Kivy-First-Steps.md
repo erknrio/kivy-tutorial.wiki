@@ -6,9 +6,10 @@ Kivy es un framework python multiplataforma orientado a crear NUI (Natural User 
 
 Tenemos varios métodos de instalación. Nos centramos en Linux que viene con dos:
 
-Usando el sistema de paquetes de nuestra distribución y PPAs: https://kivy.org/docs/installation/installation-linux.html#ubuntu-kubuntu-xubuntu-lubuntu-saucy-and-above.
+1.- Usando el sistema de paquetes de nuestra distribución y PPAs (recomendado): https://kivy.org/docs/installation/installation-linux.html#ubuntu-kubuntu-xubuntu-lubuntu-saucy-and-above.
 
-Usando virtualenv: https://kivy.org/docs/installation/installation-linux.html#installation-in-a-virtual-environment.
+2.- Usando virtualenv (falla el streaming de vídeo):
+https://kivy.org/docs/installation/installation-linux.html#installation-in-a-virtual-environment.
 
 Para otro tipo de SO como Windows, OS X o Raspberry ir al siguiente enlace: https://kivy.org/docs/gettingstarted/installation.html.
 
